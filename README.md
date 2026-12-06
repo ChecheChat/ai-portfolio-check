@@ -47,4 +47,4 @@ CC BY-NC-SA 4.0：可以用、可以改、可以转发，要署名车车，不�
 
 ## 作者
 
-车车 · X [@Chechecheur](https://x.com/Chechecheur) · 微信 chilillll 备注「清单」
+车车 · X [@Chechecheur](https://x.com/Chechecheur) · 微信 chilillll 备注「作品集」
